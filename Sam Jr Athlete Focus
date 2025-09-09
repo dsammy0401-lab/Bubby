@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sam Jr. - Coronado Cougars Showcase</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #f0f0f0;
+      font-family: 'Segoe UI', sans-serif;
+      color: #333;
+    }
+
+    .athlete-showcase {
+      display: flex;
+      flex-wrap: wrap;
+      background: #fff;
+      margin: 2rem auto;
+      max-width: 1000px;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(0,0,0,0.1);
+    }
+
+    .image-frame {
+      position: relative;
+      flex: 1 1 300px;
+      margin-right: 2rem;
+    }
+
+    .image-frame img {
+      width: 100%;
+      border: 6px solid #800000; /* Coronado maroon */
+      border-radius: 8px;
+    }
+
+    .team-badge {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      background: #800000;
+      color: #fff;
+      padding: 0.5rem 1rem;
+      font-weight: bold;
+      border-radius: 6px;
+      box-shadow: 0 0 6px rgba(0,0,0,0.2);
+    }
+
+    .stats-banner {
+      flex: 1 1 300px;
+      background: #fdfdfd;
+      padding: 1rem;
+      border-left: 4px solid #800000;
+      border-radius: 8px;
+    }
+
+    .stats-banner h2 {
+      margin-top: 0;
+      font-size: 1.8rem;
+      color: #800000;
+    }
+
+    .stats-banner p {
+      margin: 0.5rem 0;
+      font-size: 1rem;
+    }
+
+    .stats-banner blockquote {
+      margin-top: 1rem;
+      font-style: italic;
+      color: #555;
+      border-left: 3px solid #ccc;
+      padding-left: 1rem;
+    }
+
+    @media (max-width: 768px) {
+      .athlete-showcase {
+        flex-direction: column;
+      }
+
+      .image-frame {
+        margin-right: 0;
+        margin-bottom: 1.5rem;
+      }
+
+      .stats-banner {
+        border-left: none;
+        border-top: 4px solid #800000;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="athlete-showcase">
+    <div class="image-frame">
+      <img src="your-image-path.jpg" alt="Sam Jr. - Coronado Cougars" />
+      <div class="team-badge">🐾 Coronado Cougars</div>
+    </div>
+    <div class="stats-banner">
+      <h2>Sam Dickison Jr.</h2>
+      <p><strong>Soccer:</strong> Winger / Striker · Goals: 12 · Assists: 8</p>
+      <p><strong>Wrestling:</strong> 132 lb · Record: 18-4 · Regional Finalist</p>
+      <blockquote>"Play fast. Stay focused. Finish strong."</blockquote>
+    </div>
+  </section>
+
+</body>
+</html>
